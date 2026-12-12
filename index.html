@@ -3,37 +3,41 @@
 <title>収益化ボード 12/12</title>
 <style>
 *{box-sizing:border-box;margin:0}
-body{height:100dvh;padding:10px;background:#eef1f8;font-family:sans-serif;color:#16224a;display:flex;flex-direction:column;gap:8px;overflow:hidden}
-.card{background:#fff;border-radius:14px;padding:10px 12px}
+html,body{height:100%}
+body{height:100dvh;padding:8px;background:#eef1f8;font-family:sans-serif;color:#16224a;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.card{background:#fff;border-radius:14px;padding:8px 11px}
+.main{flex:1;min-height:0;display:flex;flex-direction:column}
+.upd{font-size:12px;color:#c7d2fe;margin-top:5px;white-space:nowrap}
 .head{background:#16224a;color:#fff}
 .top{display:flex;justify-content:space-between;align-items:center;font-size:13px}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#22c55e;animation:p 1s infinite alternate;vertical-align:-1px}
 @keyframes p{from{opacity:.3;transform:scale(.8)}to{opacity:1;transform:scale(1.35)}}
 .muse{display:inline-block;animation:b 1.2s ease-in-out infinite alternate}
 @keyframes b{from{transform:translateY(0)}to{transform:translateY(-4px)}}
-h1{font-size:24px;margin:4px 0 2px}
-.sub{font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 12px}
-.fbar{height:8px;background:#33456e;border-radius:99px;margin-top:6px;overflow:hidden}
+h1{font-size:23px;margin:3px 0 2px;line-height:1.15}
+.sub{font-size:13px;display:flex;justify-content:space-between;flex-wrap:nowrap;gap:2px 8px;white-space:nowrap}
+.fbar{height:7px;background:#33456e;border-radius:99px;margin-top:5px;overflow:hidden}
 .fbar i{display:block;height:100%;width:22.5%;background:#7db4ff;border-radius:99px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px}
-.g{display:grid;grid-template-columns:1fr auto 38px;align-items:center;gap:6px;padding:5px 6px;border-radius:8px;background:#f4f6fb;font-size:14px}
+.grid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(9,minmax(0,1fr));gap:3px 10px}
+.g{display:grid;grid-template-columns:1fr auto 34px;align-items:center;gap:2px 4px;padding:2px 6px;border-radius:8px;background:#f4f6fb;font-size:13px;min-height:0;overflow:hidden}
 .g .n{font-weight:bold;white-space:nowrap}
 .g .c{color:#475569;font-size:13px}
 .g .p{font-weight:bold;text-align:right}
-.g .bar{grid-column:1/4;height:4px;background:#e2e8f0;border-radius:99px;overflow:hidden}
+.g .bar{grid-column:1/4;height:3px;background:#e2e8f0;border-radius:99px;overflow:hidden}
 .g .bar i{display:block;height:100%}
-.note{font-size:11px;color:#64748b;line-height:1.5}
-.foot{font-size:14px;font-weight:bold;text-align:center}
+.note{font-size:10.5px;color:#64748b;line-height:1.35}
+.foot{font-size:13px;font-weight:bold;text-align:center;padding:7px 8px;white-space:nowrap}
 </style></head><body>
 <div class="card head">
 <div class="top"><span><span class="dot"></span> ミューズ作業中・分析中 <span class="muse">●</span></span><span>収益化ボード 12/12</span></div>
 <h1>判定：まだ作らない</h1>
 <div class="sub"><span>ファン <b>9/40人（22.5%）</b></span><span>今日 <b>+0件・+0%</b></span><span>次の判断 12/14</span></div>
 <div class="fbar"><i></i></div>
-<div class="sub" style="margin-top:6px"><span>トークン使用量 1%（未確認）</span><span>リセット 12/18</span></div>
+<div class="sub" style="margin-top:5px"><span>トークン使用量 1%（未確認）</span><span>リセット 12/18</span></div>
+<div class="upd">リアルタイムではありません　更新：2026/12/12 23:32時点</div>
 </div>
-<div class="card">
-<div style="font-weight:bold;margin-bottom:6px">ジャンル別　件数と％ <span style="font-size:11px;color:#64748b;font-weight:normal">％＝使える素材（応用＋問題）の割合</span></div>
+<div class="card main">
+<div style="font-weight:bold;margin-bottom:5px">ジャンル別　件数と％ <span style="font-size:10px;color:#64748b;font-weight:normal;white-space:nowrap">％＝使える素材（応用＋問題）割合</span></div>
 <div class="grid">
 <div class="g"><span class="n">資格</span><span class="c">898件</span><span class="p" style="color:#16a34a">61%</span><span class="bar"><i style="width:61%;background:#16a34a"></i></span></div>
 <div class="g"><span class="n">学習</span><span class="c">296件</span><span class="p" style="color:#d97706">22%</span><span class="bar"><i style="width:22%;background:#d97706"></i></span></div>
