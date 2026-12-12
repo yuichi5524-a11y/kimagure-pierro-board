@@ -1,83 +1,68 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>収益化ボード 12/12</title>
+<title>収益化ボード 12/13</title>
 <style>
 *{box-sizing:border-box;margin:0}
-html,body{height:100%}
-body{height:100dvh;padding:7px;background:#eef1f8;font-family:sans-serif;color:#16224a;display:flex;flex-direction:column;gap:5px;overflow:hidden}
-.card{background:#fff;border-radius:13px;padding:7px 10px}
+body{height:100dvh;padding:6px;background:#eef1f8;font-family:sans-serif;color:#16224a;display:flex;flex-direction:column;gap:4px;overflow:hidden}
+.card{background:#fff;border-radius:12px;padding:6px 9px}
 .head{background:#16224a;color:#fff}
-.top{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;white-space:nowrap}
-.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22c55e;animation:p 1s infinite alternate;vertical-align:-1px}
-@keyframes p{from{opacity:.3;transform:scale(.8)}to{opacity:1;transform:scale(1.35)}}
-.muse{display:inline-block;animation:b 1.2s ease-in-out infinite alternate}
-@keyframes b{from{transform:translateY(0)}to{transform:translateY(-3px)}}
-h1{font-size:21px;margin:2px 0;line-height:1.15}
-.sub{font-size:12.5px;display:flex;justify-content:space-between;flex-wrap:nowrap;gap:2px 6px;white-space:nowrap}
-.fbar{height:6px;background:#33456e;border-radius:99px;margin:4px 0;overflow:hidden}
-.fbar i{display:block;height:100%;width:22.5%;background:#7db4ff;border-radius:99px}
-.upd{font-size:11px;color:#c7d2fe;margin-top:3px;white-space:nowrap}
-.cycle{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:center;gap:3px;text-align:center}
-.stage{background:#f1f5f9;border-radius:9px;padding:5px 2px;font-size:12.5px;font-weight:bold;color:#64748b}
-.stage small{display:block;font-size:10.5px;font-weight:normal;margin-top:1px}
-.stage.now{background:#2563eb;color:#fff;box-shadow:0 0 0 2px #93c5fd}
-.stage.done{color:#16a34a}
-.arrow{color:#94a3b8;font-size:12px}
-.trial{font-size:12px;line-height:1.45;margin-top:6px}
-.trial b{color:#2563eb}
+.top{display:flex;justify-content:space-between;font-size:12px;white-space:nowrap}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22c55e;animation:p 1s infinite alternate}
+@keyframes p{from{opacity:.3}to{opacity:1}}
+h1{font-size:19px;line-height:1.15}
+.sub{font-size:12px;display:flex;justify-content:space-between;white-space:nowrap;gap:4px}
+.fbar{height:5px;background:#33456e;border-radius:99px;margin:3px 0;overflow:hidden}.fbar i{display:block;height:100%;width:22.5%;background:#7db4ff}
+.upd{font-size:10px;color:#c7d2fe;white-space:nowrap}
+h2{font-size:13px;margin-bottom:3px}h2 span{font-size:10px;color:#64748b;font-weight:normal}
+.flow{font-size:11.5px;line-height:1.45}
+.flow b{color:#2563eb}
+.trial{font-size:11.5px;line-height:1.45;border-top:1px solid #e2e8f0;margin-top:4px;padding-top:4px}
 .main{flex:1;min-height:0;display:flex;flex-direction:column}
-h2{font-size:13.5px;margin-bottom:4px}
-h2 span{font-size:10px;color:#64748b;font-weight:normal;white-space:nowrap}
-.grid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(6,minmax(0,1fr));gap:3px 9px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:3px 9px}
-.g{display:grid;grid-template-columns:1fr auto 32px;align-items:center;gap:1px 4px;padding:2px 6px;border-radius:8px;background:#f4f6fb;font-size:12.5px;min-height:0;overflow:hidden}
-.g .n{font-weight:bold;white-space:nowrap}
-.g .c{color:#475569}
-.g .p{font-weight:bold;text-align:right}
-.g .bar{grid-column:1/4;height:3px;background:#e2e8f0;border-radius:99px;overflow:hidden}
-.g .bar i{display:block;height:100%}
-.note{font-size:10px;color:#64748b;line-height:1.35;margin-top:4px}
+.grid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:repeat(4,minmax(0,1fr));gap:3px 6px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:3px 6px}
+.g{display:grid;grid-template-columns:1fr auto;align-items:center;padding:2px 5px;border-radius:7px;background:#f4f6fb;font-size:11.5px;min-height:0;overflow:hidden}
+.g .n{font-weight:bold;white-space:nowrap}.g .p{font-weight:bold}
+.g .bar{grid-column:1/3;height:3px;background:#e2e8f0;border-radius:99px;overflow:hidden}.g .bar i{display:block;height:100%}
+.note{font-size:9.5px;color:#64748b;line-height:1.3;margin-top:3px}
 </style></head><body>
 <div class="card head">
-<div class="top"><span><span class="dot"></span> ミューズ作業中・分析中 <span class="muse">●</span></span><span>収益化ボード 12/12</span></div>
+<div class="top"><span><span class="dot"></span> ミューズ作業中</span><span>収益化ボード 12/13</span></div>
 <h1>判定：まだ作らない</h1>
-<div class="sub"><span>ファン <b>9/40人（22.5%）</b></span><span>約束期限 12/20・残り8日</span></div>
+<div class="sub"><span>ファン <b>9/40人（22.5%）</b></span><span>約束期限 12/20・残り7日</span></div>
 <div class="fbar"><i></i></div>
-<div class="sub" style="font-size:11.5px"><span>今日 <b>+0件・+0%</b></span><span>次の判断 12/14</span><span>トークン使用量 —（未確認）</span></div>
-<div class="upd">リアルタイムではありません　更新：2026/12/12 23:40時点</div>
+<div class="sub" style="font-size:11px"><span>今日 +0件・+0%</span><span>次の判断 12/14</span><span>トークン —（未確認）</span></div>
+<div class="upd">リアルタイムではありません　更新：2026/12/13 00:17時点</div>
 </div>
 <div class="card">
-<div class="cycle">
-<div class="stage done">収集<small>完了</small></div><div class="arrow">→</div>
-<div class="stage done">整理整頓<small>完了</small></div><div class="arrow">→</div>
-<div class="stage now">分析<small>作業中</small></div><div class="arrow">→</div>
-<div class="stage">型の検証<small>未着手</small></div>
-</div>
-<div class="trial"><b>次に検証する型：</b>資格・分野別のおすすめ組み合わせと順番<br>
-<b>小さく試す：</b>1本だけ／12/14判断後すぐ／保存・遷移・フォローで見る<br>
-<b>制作・投稿停止中／再開条件：</b>12/14判断で試せる素材がそろえば再開</div>
+<h2>型を試す流れ <span>方針12/13：Xとnoteだけ（Instagram・Threadsは転載のみ）・テーマ全体</span></h2>
+<div class="flow">情報収集 → 整理整頓 → <b>型を試す</b> → 改善 → 修正（繰り返し）<br>
+ルール：変えるのは1つ／見る数字1つ／期間3日／結果を1行で記録</div>
+<div class="trial"><b>試し1（12/13〜12/15）</b> 固定ポスト1行目を「電工・算数の記事67本から、スロットが今日の1本を選びます。」に変更<br>
+見る数字：固定ポスト表示/日　基準 約20回/日（累計274回）　結果：12/15に記入</div>
+<div class="trial"><b>試し2（12/16〜12/21）</b> A受験生向け／B電工2種向け を3日ずつ交代で比べる　結果：12/21に記入<br>
+毎日チェック：ファン数（X・note・Instagram・Threads）／固定ポスト表示／その日の投稿数</div>
 </div>
 <div class="card main">
-<h2>使える素材の％ <span>％＝応用＋問題の割合</span></h2>
+<h2>使える素材の％ <span>％＝応用＋問題の割合・件数</span></h2>
 <div class="grid">
-<div class="g"><span class="n">資格</span><span class="c">898件</span><span class="p" style="color:#16a34a">61%</span><span class="bar"><i style="width:61%;background:#16a34a"></i></span></div>
-<div class="g"><span class="n">学習</span><span class="c">296件</span><span class="p" style="color:#d97706">22%</span><span class="bar"><i style="width:22%;background:#d97706"></i></span></div>
-<div class="g"><span class="n">本</span><span class="c">58件</span><span class="p" style="color:#dc2626">19%</span><span class="bar"><i style="width:19%;background:#dc2626"></i></span></div>
-<div class="g"><span class="n">グルメ</span><span class="c">58件</span><span class="p" style="color:#dc2626">16%</span><span class="bar"><i style="width:16%;background:#dc2626"></i></span></div>
-<div class="g"><span class="n">投資</span><span class="c">58件</span><span class="p" style="color:#dc2626">14%</span><span class="bar"><i style="width:14%;background:#dc2626"></i></span></div>
-<div class="g"><span class="n">エンタメ</span><span class="c">58件</span><span class="p" style="color:#dc2626">10%</span><span class="bar"><i style="width:10%;background:#dc2626"></i></span></div>
-<div class="g"><span class="n">科学・技術</span><span class="c">58件</span><span class="p" style="color:#dc2626">9%</span><span class="bar"><i style="width:9%;background:#dc2626"></i></span></div>
-<div class="g"><span class="n">旅行</span><span class="c">58件</span><span class="p" style="color:#dc2626">7%</span><span class="bar"><i style="width:7%;background:#dc2626"></i></span></div>
-<div class="g"><span class="n">ゲーム</span><span class="c">58件</span><span class="p" style="color:#dc2626">7%</span><span class="bar"><i style="width:7%;background:#dc2626"></i></span></div>
-<div class="g"><span class="n">音楽</span><span class="c">58件</span><span class="p" style="color:#dc2626">5%</span><span class="bar"><i style="width:5%;background:#dc2626"></i></span></div>
-<div class="g"><span class="n">ハウツー</span><span class="c">58件</span><span class="p" style="color:#dc2626">0%</span><span class="bar"><i style="width:0%;background:#dc2626"></i></span></div>
-<div class="g"><span class="n">副業</span><span class="c">58件</span><span class="p" style="color:#dc2626">0%</span><span class="bar"><i style="width:0%;background:#dc2626"></i></span></div>
+<div class="g"><span class="n">資格 898</span><span class="p" style="color:#16a34a">61%</span><span class="bar"><i style="width:61%;background:#16a34a"></i></span></div>
+<div class="g"><span class="n">学習 296</span><span class="p" style="color:#d97706">22%</span><span class="bar"><i style="width:22%;background:#d97706"></i></span></div>
+<div class="g"><span class="n">本 58</span><span class="p" style="color:#dc2626">19%</span><span class="bar"><i style="width:19%;background:#dc2626"></i></span></div>
+<div class="g"><span class="n">グルメ 58</span><span class="p" style="color:#dc2626">16%</span><span class="bar"><i style="width:16%;background:#dc2626"></i></span></div>
+<div class="g"><span class="n">投資 58</span><span class="p" style="color:#dc2626">14%</span><span class="bar"><i style="width:14%;background:#dc2626"></i></span></div>
+<div class="g"><span class="n">エンタメ 58</span><span class="p" style="color:#dc2626">10%</span><span class="bar"><i style="width:10%;background:#dc2626"></i></span></div>
+<div class="g"><span class="n">科学・技術 58</span><span class="p" style="color:#dc2626">9%</span><span class="bar"><i style="width:9%;background:#dc2626"></i></span></div>
+<div class="g"><span class="n">旅行 58</span><span class="p" style="color:#dc2626">7%</span><span class="bar"><i style="width:7%;background:#dc2626"></i></span></div>
+<div class="g"><span class="n">ゲーム 58</span><span class="p" style="color:#dc2626">7%</span><span class="bar"><i style="width:7%;background:#dc2626"></i></span></div>
+<div class="g"><span class="n">音楽 58</span><span class="p" style="color:#dc2626">5%</span><span class="bar"><i style="width:5%;background:#dc2626"></i></span></div>
+<div class="g"><span class="n">ハウツー 58</span><span class="p" style="color:#dc2626">0%</span><span class="bar"><i style="width:0%;background:#dc2626"></i></span></div>
+<div class="g"><span class="n">副業 58</span><span class="p" style="color:#dc2626">0%</span><span class="bar"><i style="width:0%;background:#dc2626"></i></span></div>
 </div>
-<h2 style="margin-top:6px">証拠URLの％ <span>上の表とは意味が違います</span></h2>
+<h2 style="margin-top:5px">証拠URLの％ <span>上の表とは意味が違います</span></h2>
 <div class="grid2">
-<div class="g"><span class="n">ニュース</span><span class="c">58件</span><span class="p" style="color:#16a34a">60%</span><span class="bar"><i style="width:60%;background:#16a34a"></i></span></div>
-<div class="g"><span class="n">農業・漁業</span><span class="c">58件</span><span class="p" style="color:#d97706">47%</span><span class="bar"><i style="width:47%;background:#d97706"></i></span></div>
+<div class="g"><span class="n">ニュース 58件</span><span class="p" style="color:#16a34a">60%</span><span class="bar"><i style="width:60%;background:#16a34a"></i></span></div>
+<div class="g"><span class="n">農業・漁業 58件</span><span class="p" style="color:#d97706">47%</span><span class="bar"><i style="width:47%;background:#d97706"></i></span></div>
 </div>
-<div class="note">％対象外：SNS 58件・映画 404件・人物 2件<br>58件は実数です。仮の値ではありません（全ジャンルの実際の表で確認済み）</div>
+<div class="note">％対象外：SNS 58件・映画 404件・人物 2件／58件は実数です（全ジャンルの実際の表で確認済み）</div>
 </div>
 </body></html>
